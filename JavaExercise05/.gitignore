@@ -1,0 +1,7 @@
+build/
+bin/
+target/
+*.class
+*.log
+src/main/memo
+src/main/webapp/META-INF/context.xml

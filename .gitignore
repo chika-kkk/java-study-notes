@@ -1,0 +1,11 @@
+**/build/
+**/bin/
+**/target/
+**/.metadata/
+**/.recommenders/
+**/.settings/
+**/WEB-INF/lib/
+**/src/main/memo
+**/src/main/webapp/META-INF/context.xml
+*.class
+*.log
